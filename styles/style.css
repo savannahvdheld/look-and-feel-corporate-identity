@@ -177,16 +177,6 @@ border-top-right-radius: 20px;
   margin-top: 10px;
 }
 
-.HamburgerMenu {
-  width: 20px;
-  grid-column:3;
-  background-color: transparent;
-  color:var( --base-bleached-silk);
-  grid-row:1;
-  justify-items: center;
-  margin-top: 29px;
-  border:none;
-  }
 .Logo_Pediaconnect {
   width: 50px;
   justify-content: center;
