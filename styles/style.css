@@ -316,6 +316,7 @@ nav{
     display: block;
   }
 }
+
 #preferences{
 /* STYLING DROPDOWN MENU CHECKLIST. Dit komt te staan in Preferences */
 
@@ -353,7 +354,7 @@ div{
   cursor: pointer;
 }
 .dropdown-content label:hover {
-  background: #f5f5f5;
+  background: var(--l200-bleached-silk);
 }
 .selected-options {
   margin-top: 10px;
@@ -364,8 +365,6 @@ div{
 }
 
 }
- 
-
 
 /* FOOTER */
 footer{
